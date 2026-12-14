@@ -685,6 +685,6 @@ test("integra Umdaar e Bukatsu sem confundir a ficha reconstruída com a ediçã
     assert.ok(source(id).chapters.every(chapter => chapter.mode === "book-map"));
   }
   const record = source("bukatsu").chapters.find(chapter => chapter.id === "bukatsu-historico-reconstrucao");
-  assert.match(record.html.pt, /Escolha expressa de Lucas/);
-  assert.match(record.html.pt, /Não é uma página recuperada/);
+  assert.match(record.html.pt, /Por escolha de Lucas/);
+  assert.match(record.html.pt, /não é uma página oficial recuperada/);
 });
