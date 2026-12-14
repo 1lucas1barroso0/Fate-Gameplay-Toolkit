@@ -1,3 +1,4 @@
+import { readExpansions } from "../scripts/read-expansions.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -58,7 +59,7 @@ test('backup comparison is non-mutating and distinguishes identical, changed and
 });
 test('all individual chapter assets preserve both languages exactly', async () => {
   const rules = JSON.parse(await readFile('content/rules.json', 'utf8'));
-  const expansions = JSON.parse(await readFile('content/expansions.json', 'utf8'));
+  const expansions = await readExpansions();
   const sources = [{ id: 'fate-condensed', chapters: rules }, ...expansions.sources];
   let count = 0;
   for (const source of readerCatalog.sources) for (const chapter of source.chapters) for (const language of ['pt','en']) {

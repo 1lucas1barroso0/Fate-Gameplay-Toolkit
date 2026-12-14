@@ -1,0 +1,418 @@
+[
+  {
+    "id": "umdaar",
+    "title": {
+      "pt": "Umdaar: Rebel Broadcast Edition",
+      "en": "Umdaar: Rebel Broadcast Edition"
+    },
+    "shortTitle": {
+      "pt": "Umdaar",
+      "en": "Umdaar"
+    },
+    "year": 2026,
+    "kind": "expansion",
+    "tags": [
+      {
+        "pt": "Oficial",
+        "en": "Official"
+      },
+      {
+        "pt": "Jogo autônomo",
+        "en": "Standalone game"
+      },
+      {
+        "pt": "Opcional",
+        "en": "Optional"
+      }
+    ],
+    "description": {
+      "pt": "Romance planetário expandido: campeões, estandartes, exploração e resistência.",
+      "en": "Expanded planetary romance: champions, banners, exploration and resistance."
+    },
+    "contentNote": {
+      "pt": "Mapa editorial bilíngue da edição de 2026 e de seis arquivos de apoio; não reproduz o livro.",
+      "en": "Bilingual editorial map of the 2026 edition and six support files; does not reproduce the book."
+    },
+    "officialUrl": "https://evilhat.com/fate-of-umdaar-playtesting-now/",
+    "referenceUrl": {
+      "pt": "https://evilhat.itch.io/umdaar",
+      "en": "https://evilhat.itch.io/umdaar"
+    },
+    "licenseUrl": "https://faterpg.com/official-licensing-fate",
+    "sourceRevision": "pdf-sha256:ceef8d45d84194b5d982641b942bac8f8b596c61505ed9b8e1e7f4881dbfb840",
+    "attribution": {
+      "pt": "Umdaar © 2026 Evil Hat Productions, LLC; Dave Joria, com contribuições de Pam Punzalan, Misha Bushyager, Mahar Mangahas, Helena Real, Soup e James Mendez Hodes. Edição Rebel Broadcast. Direitos da obra reservados; síntese editorial independente.",
+      "en": "Umdaar © 2026 Evil Hat Productions, LLC; Dave Joria, with contributions from Pam Punzalan, Misha Bushyager, Mahar Mangahas, Helena Real, Soup and James Mendez Hodes. Rebel Broadcast Edition. Book rights reserved; independent editorial summary."
+    },
+    "chapters": [
+      {
+        "id": "umdaar-world",
+        "title": {
+          "pt": "Introdução: romance planetário",
+          "en": "Introduction: planetary romance"
+        },
+        "label": {
+          "pt": "Páginas 8–15",
+          "en": "Pages 8–15"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O cenário combina tecnologia de eras perdidas, magia, criaturas e lutas contra tiranos. Após a fragmentação do passado, os domínios dos Mestres coexistem com comunidades livres e regiões selvagens; artefatos dos Demiurgos podem tanto libertar quanto ameaçar.</p><p>A mesa escolhe se enfatiza resistência, diplomacia, exploração ou arqueologia. O livro de 2026 amplia o cenário de 2015, não é apenas uma atualização de números.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The setting combines ancient technology, magic, creatures and struggles against tyrants. After the shattering of the old world, domains of the Masters coexist with free communities and wild regions; Demiurge artifacts can liberate or threaten.</p><p>Choose resistance, diplomacy, exploration or archaeology as the focus. The 2026 book expands the 2015 setting rather than merely changing statistics.</p>"
+        }
+      },
+      {
+        "id": "umdaar-foundation",
+        "title": {
+          "pt": "Fundação e contrato social",
+          "en": "Foundation and social contract"
+        },
+        "label": {
+          "pt": "Páginas 16–24",
+          "en": "Pages 16–24"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Definam expectativas, responsabilidades, referências de gênero e limites antes da primeira aventura. A ficha de jogo registra inspirações, elementos e aspectos do mundo. Revisitem os elementos ao longo da campanha para incorporar descobertas e decisões dos personagens.</p><p>O contrato social permite ajustar tom e intensidade; nenhuma ferramenta substitui o acordo coletivo.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Establish expectations, responsibilities, genre touchstones and boundaries before the first adventure. The game worksheet records inspirations, elements and world aspects. Revisit these as discoveries and character choices develop.</p><p>The social contract supports adjustments to tone and intensity; no tool replaces group agreement.</p>"
+        }
+      },
+      {
+        "id": "umdaar-banners",
+        "title": {
+          "pt": "Estandartes e grupos",
+          "en": "Banners and groups"
+        },
+        "label": {
+          "pt": "Páginas 25–44",
+          "en": "Pages 25–44"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O estandarte organiza a identidade da equipe, seu lugar de atuação, sua base, comunidade, contato, reputação e oposição local. Dignitários lidam com política e alianças; Rebeldes enfrentam opressão; Desbravadores percorrem regiões desconhecidas; Arqueonautas investigam ruínas e relíquias.</p><p>Use a ficha própria para alinhar as aventuras a esse propósito coletivo. Escolher um estandarte não elimina os outros tipos de conflito.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>A banner establishes the team’s identity, region, base, community, contact, reputation and local opponent. Dignitaries negotiate politics and alliances; Rebels oppose oppression; Pathfinders explore the unknown; Archaeonauts investigate ruins and relics.</p><p>Use its dedicated sheet to align adventures with the team purpose. A banner does not rule out other kinds of conflict.</p>"
+        }
+      },
+      {
+        "id": "umdaar-champions",
+        "title": {
+          "pt": "Campeões: criação",
+          "en": "Champions: creation"
+        },
+        "label": {
+          "pt": "Páginas 45–70",
+          "en": "Pages 45–70"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Combine arquétipo e bioforma para definir papel e características. Crie aspectos que revelem identidade, relações e dificuldades; distribua perícias, selecione façanhas e prepare recarga, estresse e consequências. Consulte as opções de cada arquétipo e bioforma na edição, em vez de transferir estatísticas de Mestres de Umdaar de 2015.</p><p>A bioforma não determina automaticamente moralidade nem personalidade. O grupo pode adaptar a combinação à ficção.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Combine archetype and bioform to establish role and characteristics. Create aspects that reveal identity, relationships and trouble; allocate skills, choose stunts and establish refresh, stress and consequences. Consult the edition’s options rather than importing numbers from 2015 Masters of Umdaar.</p><p>Bioform does not automatically determine morality or personality. The group can adapt the combination to its fiction.</p>"
+        }
+      },
+      {
+        "id": "umdaar-stunts",
+        "title": {
+          "pt": "Façanhas e progressão",
+          "en": "Stunts and advancement"
+        },
+        "label": {
+          "pt": "Páginas 71–102",
+          "en": "Pages 71–102"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Há opções ligadas a arquétipos, bioformas, estandartes e recursos como companheiros, itens mágicos, tecnologia antiga e transformação. Ao criar uma façanha, delimite a situação, efeito e custo; compare com opções do livro para não dominar a mesa.</p><p>Marcos menores e maiores tratam mudanças e crescimento, incluindo progressão das perícias. Os Sentinelas de Safira são equipe de exemplo, útil para observar como suas fichas e estandarte se relacionam.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Options are tied to archetypes, bioforms, banners and resources such as companions, magic items, ancient technology and transformation. When creating a stunt, delimit situation, effect and cost and compare with book examples.</p><p>Minor and major milestones handle change and advancement, including skill improvement. The Sapphire Sentinels are an example team whose character and banner sheets show the relationship between individual and group.</p>"
+        }
+      },
+      {
+        "id": "umdaar-resolution",
+        "title": {
+          "pt": "Ações, aspectos e recursos",
+          "en": "Actions, aspects and resources"
+        },
+        "label": {
+          "pt": "Páginas 103–129",
+          "en": "Pages 103–129"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>A resolução usa as quatro ações de Fate, resultados e oposição; aspectos conectam verdade ficcional e economia de pontos de destino. Invocações, forçadas e vantagens precisam de justificativa narrativa.</p><p>O narrador prepara situações com objetivos e consequências, em vez de determinar previamente a solução. Consulte as regras específicas antes de combinar um módulo do Condensado com este cenário.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Resolution uses Fate’s four actions, outcomes and opposition; aspects connect fictional truth with the fate-point economy. Invocations, compels and advantages need fictional justification.</p><p>The GM prepares situations with goals and consequences rather than deciding their solution in advance. Check the specific rules before combining a Condensed module with this setting.</p>"
+        }
+      },
+      {
+        "id": "umdaar-scenes",
+        "title": {
+          "pt": "Desafios, disputas e conflitos",
+          "en": "Challenges, contests and conflicts"
+        },
+        "label": {
+          "pt": "Páginas 130–143",
+          "en": "Pages 130–143"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Escolha a estrutura conforme o problema: tarefas múltiplas, disputa por um objetivo ou tentativa de tirar a oposição de cena. Use zonas e aspectos de situação para tornar o ambiente relevante. Estresse, consequências, concessão, derrota e trabalho em equipe são tratados no capítulo.</p><p>Nem todo perigo exige combate. Deixe claro o que se pode alcançar e o que está em risco.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Select the structure that fits: multiple tasks, a race towards an objective, or an attempt to take the opposition out. Use zones and situation aspects to make environments matter. Stress, consequences, conceding, being taken out and teamwork are addressed here.</p><p>Not every danger requires combat. Make the attainable goal and stakes clear.</p>"
+        }
+      },
+      {
+        "id": "umdaar-geography",
+        "title": {
+          "pt": "A forma do mundo",
+          "en": "The shape of the world"
+        },
+        "label": {
+          "pt": "Páginas 144–224",
+          "en": "Pages 144–224"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>A herança Demiurga molda tecnologia, materiais e ameaças. Terras Livres são comunidades autônomas; Domínios do Medo abrigam opressão; os nexos selvagens pedem exploração e adaptação; ruínas guardam informações, armadilhas e vestígios do passado.</p><p>O tipo de região muda as perguntas a fazer, os recursos disponíveis e quem sofre as consequências de uma missão. Use os exemplos do livro como ponto de partida para uma região própria.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The Demiurge legacy shapes technology, materials and threats. Freelands are autonomous communities; Dread Domains are sites of oppression; Wildernexuses require exploration and adaptation; ruins hold knowledge, traps and remnants of the past.</p><p>The region type changes the questions, resources and people affected by a mission. Use examples as a starting point for your own region.</p>"
+        }
+      },
+      {
+        "id": "umdaar-planning",
+        "title": {
+          "pt": "Planejamento e missões",
+          "en": "Planning and missions"
+        },
+        "label": {
+          "pt": "Páginas 225–254",
+          "en": "Pages 225–254"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O planejamento transforma o propósito do estandarte em missões, obstáculos e relações significativas. Prepare o que move as forças envolvidas, por que a equipe se importa e quais decisões precisam acontecer.</p><p>Evite uma solução obrigatória: mudanças na comunidade e oposição devem refletir a ação dos campeões.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Planning turns the banner’s purpose into missions, obstacles and meaningful relationships. Prepare what drives the factions, why the team cares, and what decisions must be made.</p><p>Avoid a mandatory solution: changes in community and opposition should reflect the champions’ actions.</p>"
+        }
+      },
+      {
+        "id": "umdaar-adventures",
+        "title": {
+          "pt": "Aventuras e exemplos",
+          "en": "Adventures and examples"
+        },
+        "label": {
+          "pt": "Páginas 255–317",
+          "en": "Pages 255–317"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O continente Fellx exemplifica o uso das categorias de região. A coletânea inclui incursão a um domínio hostil, mistério numa fábrica selvagem, conflitos numa comunidade livre, uma tarefa ligada a casamento e uma aventura centrada numa relíquia.</p><p>Cada exemplo fornece preparação, cenas ou obstáculos, possibilidades de desfecho e elementos adaptáveis. Consulte o livro para os detalhes e personalize as relações sem impor a mesma sequência a todos os grupos.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The continent of Fellx demonstrates the region categories. Adventures include an assault on a hostile domain, a mystery in a Wildernexus factory, conflict in a Freeland community, a wedding-related task and an artifact-centered mission.</p><p>Each example supplies preparation, scenes or obstacles, outcomes and adaptable elements. Consult the book for details and personalize relationships without forcing every group through the same sequence.</p>"
+        }
+      },
+      {
+        "id": "umdaar-toolkit",
+        "title": {
+          "pt": "Caixa de ferramentas",
+          "en": "Toolkit"
+        },
+        "label": {
+          "pt": "Páginas 318–413",
+          "en": "Pages 318–413"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Criação de regiões combina terreno, população, comunidade e aspectos, com métodos próprios por tipo de região. A oposição distingue chefes, subordinados e grupos; restrições incluem contagens regressivas, limitações e resistências.</p><p>Obstáculos podem agir como perigos, bloqueios, distrações ou ambientes. Prepare tema, objetivo, momentos dramáticos, abertura e desfechos. O gerador oferece missões de ajuda, defesa, descoberta, fuga ou resgate, escolta, recuperação, solução e impedimento. Escolha o necessário, não aplique todas as camadas ao mesmo tempo.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Region creation combines terrain, population, community and aspects, with methods for each region type. Opposition distinguishes bosses, lieutenants and henchmen; constraints include countdowns, limitations and resistances.</p><p>Obstacles can function as hazards, blocks, distractions or environments. Prepare theme, objective, beats, opening and outcomes. The generator offers aid, defense, discovery, escape or rescue, escort, retrieval, solving and thwarting missions. Use only what the situation needs.</p>"
+        }
+      },
+      {
+        "id": "umdaar-genre",
+        "title": {
+          "pt": "Revisão crítica, gênero e módulos",
+          "en": "Critical review, genre and modules"
+        },
+        "label": {
+          "pt": "Páginas 414–450",
+          "en": "Pages 414–450"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O livro examina estereótipos, determinismo biológico, racismo, apagamento, vilania e primitivismo. Trate culturas e pessoas como diversas, e não como categorias morais fixas.</p><p>Os seletores de gênero alteram tom, letalidade e contexto. Regras opcionais abrangem relações, condições, listas alternativas de perícias, Fate Acelerado, estresse combinado, criação durante jogo, consequências extremas, múltiplos alvos, tempo, escala e situações complexas. Ative apenas mediante escolha de mesa, verificando se o módulo é compatível com o Condensado.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The book interrogates stereotypes, biological determinism, racism, erasure, villainy and primitivism. Treat cultures and people as diverse, not fixed moral categories.</p><p>Genre dials alter tone, lethality and context. Optional rules cover relationships, conditions, alternative skill lists, Fate Accelerated, combined stress, creation during play, extreme consequences, multiple targets, time, scale and complex situations. Enable only by table choice and check compatibility with Condensed.</p>"
+        }
+      },
+      {
+        "id": "umdaar-sheets",
+        "title": {
+          "pt": "Fichas e material de apoio",
+          "en": "Sheets and support material"
+        },
+        "label": {
+          "pt": "Páginas 451–464",
+          "en": "Pages 451–464"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O livro oferece ficha de situação complexa, fichas dos quatro estandartes, ficha de personagem e ficha de jogo. O pacote Rebel Broadcast fornecido também contém seis PDFs: referência de façanhas, fichas dos Sentinelas de Safira, fichas de estandarte, peças de montagem de personagens, ficha genérica e ficha de estandarte dos Sentinelas.</p><p>Preserve os PDFs originais para consulta privada. A página pública referencia o produto oficial, sem replicar seus materiais gráficos.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The book supplies a complex-situation sheet, sheets for all four banners, a character sheet and a game worksheet. The supplied Rebel Broadcast package also contains six PDFs: stunt reference handouts, Sapphire Sentinels character sheets, banner sheets, click-and-lock character parts, a generic character sheet and a Sapphire Sentinels banner sheet.</p><p>Keep the original PDFs for private consultation. This public page links the official product without copying its graphic materials.</p>"
+        }
+      }
+    ]
+  },
+  {
+    "id": "bukatsu",
+    "title": {
+      "pt": "Bukatsu!",
+      "en": "Bukatsu!"
+    },
+    "shortTitle": {
+      "pt": "Bukatsu!",
+      "en": "Bukatsu!"
+    },
+    "year": 2016,
+    "kind": "expansion",
+    "tags": [
+      {
+        "pt": "Licenciado",
+        "en": "Licensed"
+      },
+      {
+        "pt": "Suplemento",
+        "en": "Supplement"
+      },
+      {
+        "pt": "Opcional",
+        "en": "Optional"
+      }
+    ],
+    "description": {
+      "pt": "Comédia escolar de Fate Acelerado: clubes, rivalidades, façanhas e episódios.",
+      "en": "Fate Accelerated school comedy: clubs, rivalries, stunts and episodes."
+    },
+    "contentNote": {
+      "pt": "Mapa editorial bilíngue e ficha original reconstruída conforme escolha de Lucas.",
+      "en": "Bilingual editorial map and original reconstructed record chosen by Lucas."
+    },
+    "officialUrl": "https://www.solarentretenimento.com.br",
+    "referenceUrl": {
+      "pt": "https://www.touchelivros.com.br/bukatsu-fate-acelerado/",
+      "en": "https://www.touchelivros.com.br/bukatsu-fate-acelerado/"
+    },
+    "licenseUrl": "https://faterpg.com/official-licensing-fate",
+    "sourceRevision": "pdf-sha256:867ae5e8ed4452b014b768f9b2781a9b1c4d3c1848aa114b1bdc132ad408e008",
+    "attribution": {
+      "pt": "Bukatsu!, argumento de Igor Moreno, artes de Mario Nakano, Solar Jogos & Entretenimento, ISBN digital 978-85-69191-07-0. Endereço da editora consta nos créditos originais; referência comercial identifica a edição de 2016. Síntese independente e reconstrução não oficial; direitos da obra reservados.",
+      "en": "Bukatsu!, story by Igor Moreno, art by Mario Nakano, Solar Jogos & Entretenimento, digital ISBN 978-85-69191-07-0. Publisher address appears in original credits; retail listing identifies the 2016 edition. Independent summary and unofficial reconstruction; book rights reserved."
+    },
+    "chapters": [
+      {
+        "id": "bukatsu-school",
+        "title": {
+          "pt": "Colégio Itazura",
+          "en": "Itazura High School"
+        },
+        "label": {
+          "pt": "Páginas 6–17",
+          "en": "Pages 6–17"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O cenário transporta a lógica de animes e mangás escolares de comédia ao Fate Acelerado. O colégio e seus ambientes oferecem pontos de encontro, disputas entre clubes, obrigações e situações recorrentes. Construa histórias a partir dos alunos e das consequências sociais, não apenas de vitória física.</p><p>A proposta não é reproduzir uma escola real japonesa, mas brincar com convenções de ficção.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The setting brings school comedy anime and manga conventions to Fate Accelerated. The school and its locations offer meeting points, club rivalries, obligations and recurring situations. Build stories around students and social consequences rather than physical victory alone.</p><p>The goal is fictional school comedy, not a simulation of a real Japanese school.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-character",
+        "title": {
+          "pt": "Matrículas e personagens",
+          "en": "Enrollment and characters"
+        },
+        "label": {
+          "pt": "Páginas 18–33",
+          "en": "Pages 18–33"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O Histórico Escolar descreve o aluno, ano letivo e seus vínculos. A distribuição das seis abordagens segue Fate Acelerado: +3, +2, +2, +1, +1, +0. Estereótipo e Alívio Cômico substituem a dupla usual de conceito e dificuldade. Lema, objetivo e tipo sanguíneo aprofundam a identidade ficcional. A recarga não diminui por façanhas, pois elas vêm das escolhas previstas no cenário.</p><p>Tipo sanguíneo é convenção de caracterização do gênero, não evidência de traços psicológicos reais.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The school record describes the student, year and connections. The six approach ratings follow Fate Accelerated: +3, +2, +2, +1, +1, +0. Stereotype and Comic Relief replace the usual high concept and trouble pair. Motto, goal and blood type add fictional characterization. Refresh does not decrease for stunts because these come from specified setting choices.</p><p>Blood type is a genre convention, not evidence of real personality traits.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-clubs",
+        "title": {
+          "pt": "Clubes e passagem de ano",
+          "en": "Clubs and advancement"
+        },
+        "label": {
+          "pt": "Páginas 34–55",
+          "en": "Pages 34–55"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O catálogo oferece clubes com identidades e capacidades diferentes. O clube escolhido fornece uma façanha por ano escolar; novos anos acrescentam capacidades e a troca de clube não remove as já adquiridas. As opções específicas devem ser lidas no respectivo clube.</p><p>Use os clubes como fonte de relações, objetivos, rivalidades e conflitos cotidianos. Não trate a escolha como classe rígida nem invente bônus para clubes sem consultar a entrada.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The catalogue offers clubs with different identities and abilities. The chosen club provides a stunt for each school year; later years add capabilities and changing clubs does not erase those already acquired. Read specific options in the relevant club entry.</p><p>Use clubs to create relationships, goals, rivalries and everyday conflicts. Do not treat them as rigid classes or invent bonuses without consulting their entries.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-rules",
+        "title": {
+          "pt": "Regras escolares",
+          "en": "School rules"
+        },
+        "label": {
+          "pt": "Páginas 56–63",
+          "en": "Pages 56–63"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>Façanhas contínuas operam conforme suas condições; as de ativação compartilham reserva diária igual ao ano letivo +1. Um aluno começa com caixas de estresse de valores 1, 2 e 3; acrescenta 4 no segundo ano e 5 no terceiro. Pode marcar várias caixas para absorver dano, e o estresse some no fim da cena.</p><p>Consequências também podem ser combinadas. Na enfermaria, consequência suave exige meia cena; moderada uma cena completa; severa duas. Todas desaparecem na sessão seguinte. O capítulo também trata flashbacks, hierarquia e punições, reforçando o tom cômico.</p><p>Estas regras são específicas de Bukatsu!, não alterações automáticas ao Fate Condensado.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>Continuous stunts work under their conditions; activated ones share a daily pool equal to school year +1. A student starts with stress boxes valued 1, 2 and 3; adds 4 in second year and 5 in third. Multiple boxes may absorb damage, and stress clears at the end of a scene.</p><p>Consequences may also be combined. In the infirmary, a mild consequence requires half a scene, moderate one full scene, severe two. All clear by the next session. Flashbacks, hierarchy and punishments reinforce the comic tone.</p><p>These are Bukatsu! rules, not automatic alterations to Fate Condensed.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-episodes",
+        "title": {
+          "pt": "Criar episódios",
+          "en": "Creating episodes"
+        },
+        "label": {
+          "pt": "Páginas 64–75",
+          "en": "Pages 64–75"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>O jogo favorece episódios com conflitos claros, personagens recorrentes, humor, exagero e reviravoltas típicas do gênero. A situação escolar, os objetivos dos alunos e os demais clubes servem como motores da trama.</p><p>Comece por um problema que afete a equipe, estabeleça a pressão e permita que as abordagens dos próprios estudantes definam a resolução. Anote o que mudou na escola após a sessão; evite transformar toda situação em combate.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The game favors episodes with clear conflicts, recurring characters, humor, exaggeration and genre twists. School life, student goals and other clubs drive the story.</p><p>Start with a problem affecting the group, establish pressure and let the students’ approaches determine the solution. Record how the school changed afterwards; avoid turning every situation into combat.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-example",
+        "title": {
+          "pt": "Episódio de exemplo",
+          "en": "Example episode"
+        },
+        "label": {
+          "pt": "Páginas 76–93",
+          "en": "Pages 76–93"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Síntese editorial independente</strong></aside><p>A aventura de exemplo utiliza rivalidades e alunos prontos, com fichas contendo abordagens, façanhas, estresse e elementos de identidade. Examine a relação entre desejos, capacidades e as situações propostas para criar seus próprios episódios.</p><p>A aventura é referência de aplicação das regras. Não é necessário reproduzir a história para jogar.</p>",
+          "en": "<aside><strong>Independent editorial summary</strong></aside><p>The example adventure uses rivalries and pregenerated students, with approaches, stunts, stress and identity elements. Examine how desires, abilities and proposed situations relate when building your own episodes.</p><p>The adventure shows rules in use. You need not reproduce its plot to play.</p>"
+        }
+      },
+      {
+        "id": "bukatsu-historico-reconstrucao",
+        "title": {
+          "pt": "Histórico Escolar — reconstrução escolhida por Lucas",
+          "en": "School record — reconstruction chosen by Lucas"
+        },
+        "label": {
+          "pt": "Complemento de mesa, não oficial",
+          "en": "Unofficial table supplement"
+        },
+        "mode": "book-map",
+        "html": {
+          "pt": "<aside><strong>Escolha expressa de Lucas</strong><p>O PDF menciona uma ficha em branco nas pp. 18 e 56. Como ela não aparece identificável no exemplar fornecido, esta ficha original foi inferida das regras e dos exemplos (pp. 77–82). Não é uma página recuperada, errata ou material oficial.</p></aside><h3>Identidade</h3><p>Nome: __________ · Ano letivo: __________ · Clube atual: __________</p><p>Estereótipo: __________ · Alívio Cômico: __________ · Lema: __________ · Objetivo: __________ · Tipo sanguíneo (ficcional): __________</p><h3>Abordagens</h3><p>Cuidadoso __ · Inteligente __ · Estiloso __ · Poderoso __ · Ágil __ · Sorrateiro __</p><p>Distribua +3, +2, +2, +1, +1 e +0.</p><h3>Façanhas e recursos</h3><p>Estereótipo: __________ · Clube (ano 1): __________ · Clube (ano 2): __________ · Clube (ano 3): __________</p><p>Recarga: __ · Pontos de destino atuais: __ · Ativações disponíveis: __ (ano + 1)</p><p>Estresse: □ 1 · □ 2 · □ 3 · □ 4 (ano 2+) · □ 5 (ano 3). Caixas extras: ____.</p><p>Consequências: suave ____ · moderada ____ · severa ____.</p><p>Observações e vínculos: ___________________________________</p>",
+          "en": "<aside><strong>Lucas’s explicit choice</strong><p>The PDF mentions a blank record on pp. 18 and 56. Since it is not identifiable in the supplied copy, this original form was inferred from the rules and samples (pp. 77–82). It is not a recovered page, errata or official material.</p></aside><h3>Identity</h3><p>Name: __________ · School year: __________ · Current club: __________</p><p>Stereotype: __________ · Comic Relief: __________ · Motto: __________ · Goal: __________ · Blood type (fictional): __________</p><h3>Approaches</h3><p>Careful __ · Clever __ · Flashy __ · Forceful __ · Quick __ · Sneaky __</p><p>Allocate +3, +2, +2, +1, +1 and +0.</p><h3>Stunts and resources</h3><p>Stereotype: __________ · Club (year 1): __________ · Club (year 2): __________ · Club (year 3): __________</p><p>Refresh: __ · Current fate points: __ · Activations remaining: __ (year + 1)</p><p>Stress: □ 1 · □ 2 · □ 3 · □ 4 (year 2+) · □ 5 (year 3). Extras: ____.</p><p>Consequences: mild ____ · moderate ____ · severe ____.</p><p>Notes and relationships: ___________________________________</p>"
+        }
+      }
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import { readExpansions } from "../scripts/read-expansions.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -16,7 +17,7 @@ const asset = async url => read('public' + url);
 const location = { sourceId: readerCatalog.sources[0].id, chapterId: readerCatalog.sources[0].chapters[0].id, language: 'pt' };
 
 test('all 450 language chapters remain byte-for-byte intact in immutable book assets', async () => {
-  const condensed = await read('content/rules.json'), expansions = await read('content/expansions.json');
+  const condensed = await read('content/rules.json'), expansions = await readExpansions();
   const originals = [{ id: 'fate-condensed', chapters: condensed }, ...expansions.sources];
   assert.equal(readerCatalog.sources.length, 18);
   let count = 0;

@@ -46,3 +46,7 @@ Quando uma fonte oferece texto aberto, o site o identifica e aplica sua licença
 - [Knights of Invasion](https://evilhat.com/product/knights-of-invasion/)
 
 Fate™ é marca registrada da Evil Hat Productions, LLC. Fate Gameplay Toolkit é uma ferramenta independente, sem patrocínio ou endosso da Evil Hat.
+
+## Umdaar e Bukatsu!
+
+Umdaar: Rebel Broadcast Edition (Evil Hat, 2026) e Bukatsu! (Solar Jogos & Entretenimento, 2016) são referenciados em mapas editoriais bilíngues. O conteúdo protegido e os PDFs não são redistribuídos. O Histórico Escolar de Bukatsu! é um complemento original inferido das regras, por escolha de Lucas, explicitamente não oficial.

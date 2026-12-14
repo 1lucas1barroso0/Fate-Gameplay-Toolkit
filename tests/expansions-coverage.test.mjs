@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 
-const data = JSON.parse(await readFile(new URL("../content/expansions.json", import.meta.url), "utf8"));
+import { readExpansions } from "../scripts/read-expansions.mjs";
+const data = await readExpansions();
 const terminology = JSON.parse(await readFile(new URL("../content/fate-terminology.json", import.meta.url), "utf8"));
 
 function source(id) {
@@ -40,7 +41,7 @@ test("mantém o Condensado fora das expansões e identifica cada fonte sem ambig
   assert.equal(data.version, "2026-09-11");
   assert.deepEqual(
     data.sources.map((item) => item.id),
-    ["fate-guide", "fate-core", "fate-accelerated", "fate-adversary-toolkit", "fate-system-toolkit", "venture-city", "fate-horror-toolkit", "fate-of-cthulhu", "fate-space-toolkit", "uprising", "tachyon-squadron", "wearing-the-cape", "the-crisp-line", "secrets-of-cats", "grimoire", "fate-accessibility-toolkit", "knights-of-invasion"],
+    ["fate-guide", "fate-core", "fate-accelerated", "fate-adversary-toolkit", "fate-system-toolkit", "venture-city", "fate-horror-toolkit", "fate-of-cthulhu", "fate-space-toolkit", "uprising", "tachyon-squadron", "wearing-the-cape", "the-crisp-line", "secrets-of-cats", "grimoire", "fate-accessibility-toolkit", "knights-of-invasion", "umdaar", "bukatsu"],
   );
   assert.doesNotMatch(JSON.stringify(data.sources.map((item) => item.id)), /condensed|condensado/i);
   assert.match(data.precedence.pt, /Fate Condensado é a regra principal/);
@@ -674,4 +675,16 @@ test("mantém busca, compartilhamento e navegação móvel em todas as fontes", 
   assert.match(styles, /\.rule-source-choice-top > time \{[^}]*white-space: nowrap;/);
   assert.match(styles, /\.private-book-reader-dialog iframe \{[^}]*height:/);
   assert.doesNotMatch(styles, /\.chapter-nav \{ position: static; grid-auto-flow: column;/);
+});
+
+
+test("integra Umdaar e Bukatsu sem confundir a ficha reconstruída com a edição oficial", () => {
+  assert.equal(source("umdaar").chapters.length, 13);
+  assert.equal(source("bukatsu").chapters.length, 7);
+  for (const id of ["umdaar", "bukatsu"]) {
+    assert.ok(source(id).chapters.every(chapter => chapter.mode === "book-map"));
+  }
+  const record = source("bukatsu").chapters.find(chapter => chapter.id === "bukatsu-historico-reconstrucao");
+  assert.match(record.html.pt, /Escolha expressa de Lucas/);
+  assert.match(record.html.pt, /Não é uma página recuperada/);
 });

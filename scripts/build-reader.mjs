@@ -3,10 +3,11 @@ import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { readExpansions } from './read-expansions.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = async (name) => JSON.parse(await readFile(path.join(root, 'content', name), 'utf8'));
-const [chapters, expansions, condensed] = await Promise.all([read('rules.json'), read('expansions.json'), read('condensed-metadata.json')]);
+const [chapters, expansions, condensed] = await Promise.all([read('rules.json'), readExpansions(), read('condensed-metadata.json')]);
 const plain = (html) => html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const directory = path.join(root, 'public', 'rule-books');
 await mkdir(directory, { recursive: true });
