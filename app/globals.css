@@ -2148,3 +2148,6 @@ select,
 .bukatsu-stress span{display:grid;justify-items:center;gap:.2rem;min-width:0;font-size:.85rem;border:1px solid var(--line);padding:.45rem .15rem;border-radius:6px}
 .bukatsu-stress i{width:1.1rem;height:1.1rem;border:1px solid var(--cyan);border-radius:3px}
 .bukatsu-stress small{font-size:.6rem;color:var(--muted-foreground)}
+/* A real blank writing area survives reader cleanup of empty markup. */
+.bukatsu-field::after{content:"";display:block;height:1.35rem;border-bottom:1px solid var(--line)}
+.bukatsu-field .bukatsu-line{display:none}
